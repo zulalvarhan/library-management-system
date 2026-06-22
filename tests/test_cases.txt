@@ -1,0 +1,241 @@
+===========================================
+LIBRARY MANAGEMENT SYSTEM
+TEST CASES
+===========================================
+
+Project Name : Library Management System
+Language     : Python
+Database     : SQLite
+Interface    : CLI (Command Line Interface)
+
+===========================================
+TEST CASE 1
+===========================================
+
+Feature:
+Add Book
+
+Steps:
+1. Open the application.
+2. Select "1 - Add Book".
+3. Enter a book title.
+4. Enter an author name.
+
+Expected Result:
+- The book is successfully added to the database.
+- "Book added successfully!" message is displayed.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 2
+===========================================
+
+Feature:
+List Books
+
+Steps:
+1. Select "2 - List Books".
+
+Expected Result:
+- All books stored in the database are displayed.
+- Book ID, Title, Author and Status are shown.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 3
+===========================================
+
+Feature:
+Update Book
+
+Steps:
+1. Select "3 - Update Book".
+2. Enter an existing Book ID.
+3. Enter the new title.
+4. Enter the new author.
+
+Expected Result:
+- Book information is updated successfully.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 4
+===========================================
+
+Feature:
+Delete Book
+
+Steps:
+1. Select "4 - Delete Book".
+2. Enter an existing Book ID.
+
+Expected Result:
+- Selected book is deleted from the database.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 5
+===========================================
+
+Feature:
+Add Member
+
+Steps:
+1. Select "5 - Add Member".
+2. Enter member name.
+
+Expected Result:
+- Member is successfully added.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 6
+===========================================
+
+Feature:
+List Members
+
+Steps:
+1. Select "6 - List Members".
+
+Expected Result:
+- All registered members are displayed.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 7
+===========================================
+
+Feature:
+Update Member
+
+Steps:
+1. Select "7 - Update Member".
+2. Enter Member ID.
+3. Enter new member name.
+
+Expected Result:
+- Member information is updated.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 8
+===========================================
+
+Feature:
+Delete Member
+
+Steps:
+1. Select "8 - Delete Member".
+2. Enter Member ID.
+
+Expected Result:
+- Member is removed from the database.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 9
+===========================================
+
+Feature:
+Borrow Book
+
+Steps:
+1. Select "9 - Borrow Book".
+2. Enter a valid Member ID.
+3. Enter a valid Book ID.
+
+Expected Result:
+- Loan record is created.
+- Book status changes to BORROWED.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 10
+===========================================
+
+Feature:
+List Loans
+
+Steps:
+1. Select "10 - List Loans".
+
+Expected Result:
+- Loan records are displayed.
+- Loan ID
+- Book Title
+- Member Name
+- Loan Date
+- Book Status
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 11
+===========================================
+
+Feature:
+Return Book
+
+Steps:
+1. Select "11 - Return Book".
+2. Enter Loan ID.
+
+Expected Result:
+- Return date is updated.
+- Book status changes to AVAILABLE.
+
+Status:
+PASS
+
+
+===========================================
+TEST CASE 12
+===========================================
+
+Feature:
+Delete Loan
+
+Steps:
+1. Select "12 - Delete Loan".
+2. Enter Loan ID.
+
+Expected Result:
+- Loan record is deleted successfully.
+
+Status:
+PASS
+
+
+===========================================
+END OF TEST CASES
+===========================================

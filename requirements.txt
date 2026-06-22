@@ -1,0 +1,10 @@
+# Python Version
+Python >= 3.10
+
+# External Dependencies
+None
+
+# This project only uses Python standard library modules:
+# - sqlite3
+# - os
+# - datetime
